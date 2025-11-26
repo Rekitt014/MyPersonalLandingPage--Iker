@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Currículum de Tu Nombre</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans&display=swap');
+
+  body {
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(135deg, #81c7f5, #f0f4f8);
+    margin: 0;
+    color: #333;
+    line-height: 1.6;
+  }
+  header {
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 700px;
+    margin: 40px auto 20px;
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+  header img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #007acc;
+  }
+  header div.text-header {
+    flex-grow: 1;
+  }
+  header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    color: #007acc;
+    margin: 0;
+    user-select: none;
+  }
+  header p {
+    font-size: 1.25rem;
+    color: #555;
+    margin-top: 10px;
+    font-weight: 600;
+  }
+  nav {
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+  }
+  nav a {
+    text-decoration: none;
+    color: #007acc;
+    font-weight: 600;
+    margin: 0 15px;
+    padding: 8px 15px;
+    border: 2px solid transparent;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+  }
+  nav a:hover,
+  nav a:focus {
+    background-color: #007acc;
+    color: white;
+    border-color: #004f99;
+    outline: none;
+  }
+  main {
+    background: white;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  section {
+    margin-bottom: 30px;
+  }
+  h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    color: #004f99;
+    border-bottom: 3px solid #007acc;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+  }
+  ul {
+    list-style: inside square;
+    color: #444;
+    font-size: 1.1rem;
+  }
+  ul li {
+    margin-bottom: 12px;
+  }
+  a.email-link {
+    color: #007acc;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+  a.email-link:hover,
+  a.email-link:focus {
+    color: #004f99;
+    outline: none;
+  }
+  footer {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    text-align: center;
+    color: #666;
+    font-style: italic;
+  }
+
+  @media (max-width: 600px) {
+    header {
+      flex-direction: column;
+      text-align: center;
+    }
+    header img {
+      margin-bottom: 15px;
+    }
+    nav a {
+      display: inline-block;
+      margin: 10px 8px;
+    }
+  }
+</style>
+</head>
+<body>
+<header role="banner">
+  <img src="Foto dn.jpeg" alt="Foto de Tu Nombre" />
+  <div class="text-header">
+    <h1 tabindex="0">Iker Muñoz</h1>
+    <p tabindex="0">Desarrollador web | Especialista en Front-end y Back-end</p>
+    <nav role="navigation" aria-label="Menú principal">
+      <a href="#about" aria-label="Ir a Sobre mí">Sobre mí</a>
+      <a href="#skills" aria-label="Ir a Habilidades">Habilidades</a>
+      <a href="#contact" aria-label="Ir a Contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main role="main">
+  <section id="about" tabindex="-1" aria-labelledby="about-title">
+    <h2 id="about-title">Sobre mí</h2>
+    <p>Soy un desarrollador apasionado por <strong>HTML5, CSS3, JavaScript</strong> y me especializo en crear experiencias web accesibles y bellas.</p>
+  </section>
+
+  <section id="skills" tabindex="-1" aria-labelledby="skills-title">
+    <h2 id="skills-title">Habilidades</h2>
+    <ul>
+      <li>Programación Front-end con React y Vue</li>
+      <li>Desarrollo Back-end con Node.js y PHP</li>
+      <li>Gestión de bases de datos MySQL y MongoDB</li>
+      <li>Despliegue en AWS y GitHub Pages</li>
+    </ul>
+  </section>
+
+  <section id="contact" tabindex="-1" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contacto</h2>
+    <p>Correo electrónico: <a class="email-link" href="mailto:tucorreo@ejemplo.com">iker.mg015@gmail.com</a></p>
+    <p>Teléfono: +34 123 456 789</p>
+  </section>
+</main>
+
+<footer role="contentinfo">
+  <p>Página creada por Iker Muñoz – 2025</p>
+</footer>
+</body>
+</html>
